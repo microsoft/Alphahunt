@@ -148,7 +148,7 @@ faker
 Farama-Notifications==0.0.4
 fastapi==0.115.6
 fastjsonschema==2.20.0
-filelock==3.15.4
+filelock==3.20.1
 fire==0.6.0
 FLAML==2.1.2
 Flask==2.1.3
