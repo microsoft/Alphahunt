@@ -1,4 +1,4 @@
-azure-core~=1.32.0
+azure-core~=1.38.0
 azure-kusto-data==4.6.1
 fastapi~=0.115.5
 gymnasium~=0.29.1
