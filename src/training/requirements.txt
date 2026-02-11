@@ -130,7 +130,7 @@ comm==0.2.2
 confection==0.1.5
 config==0.5.1
 contourpy==1.2.1
-cryptography==42.0.8
+cryptography==46.0.5
 cycler==0.12.1
 cymem==2.0.8
 datasets==2.20.0
